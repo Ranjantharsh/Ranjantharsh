@@ -6,8 +6,9 @@
 
 <!-- ANIMATED INTRODUCTION -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Electrical+Engineering+Undergraduate;Strongly+Interested+in+Power+Systems;Exploring+Electronics+%26+Control+Systems;Embedded+Systems+%7C+Programming;Learning+%E2%80%A2+Designing+%E2%80%A2+Building" alt="Animated Engineering Introduction"/>
-My Curriculam Vitae 👇.
 
+
+📄Here My Curriculam Vitae 👉
 [📥 View / Download My CV](T.Tharsayan_CV.pdf)
 
 <br>
