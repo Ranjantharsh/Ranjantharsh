@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ RANJAN
+# ⚡ T.THARSAYAN
 
 ### Electrical Engineering | Power Systems | Electronics | Programming
 
